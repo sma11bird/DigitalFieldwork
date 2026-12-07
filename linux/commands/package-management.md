@@ -12,11 +12,11 @@ APT (Advanced Package Tool) is Ubuntu's package management system, it works by s
 `apt search` searches available packages by name or description when you give a keyword  
 `apt show` shows package information for that package  
 
-## how to list installed software
-`apt list --installed` for APT/DEB - contains many dependencies
+## How to list installed software
+`apt list --installed` for APT/DEB - contains many dependencies  
 `apt-mark showmanual` lists marked packages as "manual" and shows them (over automatically installed dependencies)
 
-`snap list` for Snap
+`snap list` for Snap  
 `flatpak list` for flatpak
 
 !Note: Synaptic (Package Manager) is a GUI for browsing installed packages and inspecting dependencies and removing software without having to memorise package names. Contains meticulous information about packages and much more reliable than a quick terminal check. 
