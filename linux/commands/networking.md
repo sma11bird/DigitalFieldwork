@@ -1,0 +1,19 @@
+# Linux Commands: Networking
+
+This file covers commands that involve networking in Linux, and their documentation in what I learnt.
+
+## `ip addr`
+this displays information about your computer network interfaces and their `ip add`resses.  
+`lo`	Loopback interface (your machine communicating with itself)  
+`enp0s3`	Ethernet network interface  
+`wlp2s0`	Wireless network interface  
+`inet`	IPv4 address 
+`inet6`	IPv6 address  
+`UP`	Interface is administratively enabled  
+
+clarification: not all network interfaces have a physical NIC (network interface card) behind them. For example, lo is entirely virtual - its a software only
+network that just lets a computer send network traffic to itself
+
+VirtualBox uses its own NAT system (like the router uses to translate private IP requests to the WAN that is the world wide web) by assigning a VM IP address
+who's traffic is translated so it can use the host's network connection
+
