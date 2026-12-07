@@ -21,12 +21,5 @@ VirtualBox uses its own NAT system (like the router uses to translate private IP
 who's traffic is translated so it can use the host's network connection
 
 
-## `apt`
-APT (Advanced Package Tool) is Ubuntu's package management system, it works by scanning licensed APT repositories that let you install a package.  
-`apt update` refreshes APT's local package information  
-`apt upgrade` installs available updates for installed packages  
-`apt install` installs a package
-`apt remove` uninstalls a package
-`apt search` searches available packages by name or description when you give a keyword  
-`apt show` shows package information for that package  
+
 
