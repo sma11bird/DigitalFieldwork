@@ -9,8 +9,10 @@ APT (Advanced Package Tool) is Ubuntu's package management system, it works by s
 `apt upgrade` installs available updates for installed packages  
 `apt install` installs a package
 `apt remove` uninstalls a package
+`apt purge` uninstalls a package and its system configuration
 `apt search` searches available packages by name or description when you give a keyword  
 `apt show` shows package information for that package  
+`apt extrepo enable software` if extrepo is installed through apt, use enable to configure 3rd party repos with the tool extrepo and add it to local cache. However, be careful, because extrepo configures software that may be untrusted
 
 ## How to list installed software
 `apt list --installed` for APT/DEB - contains many dependencies  
