@@ -1,7 +1,7 @@
 # Linux Commands: Networking
 
 This file covers commands that involve networking in Linux, and their documentation in what I learnt.
-Check [See README](linux/README.md) for the other files on Linux commands.
+Check [See README](DigitalFieldwork/linux/README.md) for the other files on Linux commands.
 
 ## General syntax tools:
 `&&` the second command only runs if the first succeeds: e.g. `sudo apt update && sudo apt upgrade`
