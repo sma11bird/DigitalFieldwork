@@ -1,32 +1,21 @@
-# Exercise: Setup
+# Setup
+The setup file records environment, installed software, VM configuration and why they have been chosen.
 
 Platform: My Machine
 Topic: Setup
 Date: 12/7/2026
 
-## Objective
+## Setup as of 12/7/2026
 
-What was the exercise asking me to understand or accomplish?
+Ubuntu Desktop LTS VM (VirtualBox)
+- Wireshark
+- Nmap
+- Python
+- Linux command-line tools
 
+Why VirtualBox?
+It is free, works on my experimentation machine because it runs Windows 10 Home and is straightforward to configure over other software such as VMware.
 
+Why Ubuntu Desktop?
+Ubuntu Desktop LTS has been used because it is simple, has a graphical desktop, supports Wireshark, Nmap and Python. It should be useful for learning Linux fundamentals without unnecessary programs bloating the system - perfect for a virtual machine where foundational learning is the main objective. Furthermore, it is widely used and documented, making it a likely reliable operating system.  
 
-
-## What I learned
-
-Explain the concepts and techniques you encountered in your own words.
-
-My approach
-
-Describe the steps you took and why.
-
-Problems encountered
-
-What didn't work? What did you misunderstand?
-
-Key takeaways
-
-What can you now explain or do that you couldn't before?
-
-Further learning
-
-What would you like to investigate next?
