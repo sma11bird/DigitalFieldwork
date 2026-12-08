@@ -12,7 +12,7 @@ APT (Advanced Package Tool) is Ubuntu's package management system, it works by s
 `apt purge` uninstalls a package and its system configuration
 `apt search` searches available packages by name or description when you give a keyword  
 `apt show` shows package information for that package  
-`extrepo enable software` if extrepo is installed through apt, use enable to configure 3rd party repos with the tool extrepo and add it to local cache. However, be careful, because extrepo configures software that may be untrusted
+`extrepo enable software` if extrepo is installed through apt, use enable to configure 3rd party repos with the tool extrepo and add it to the the cache list (package info in apt cache still needs to be updated). However, be careful, because extrepo configures software that may be untrusted
 
 ## How to list installed software
 `apt list --installed` for APT/DEB - contains many dependencies  
